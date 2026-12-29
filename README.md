@@ -9,12 +9,20 @@ To use the bookmarklet you selected, simply copy the bookmarklet txt and paste i
 
 ## Arcade games
 
-- [Gravity Run](Gravity-Run.txt) — Hold left or right side or use A and D. Dodge red gates.
-- [Pulse Jump](Pulse-Jump.txt) — Tap or hold Space to jump. Clear 24 spike sets.
-- [Border Rush](Border-Rush.txt) — Steer with WASD or drag. Loop home to claim 40%. Avoid bots.
-- [Skyline Swing](Skyline-Swing.txt) — Hold Space or touch to hook ahead. Release to fly.
-- [Pocket Drive](Pocket-Drive.txt) — Tap a receiver or press 1–3 to pass. Score in four downs.
+- [Gravity Run](Gravity-Run.txt) — Steer with A/D or hold either side. Grab gold and dodge red.
 
-Tap or press Space to start. R restarts. Escape or X exits. Scores are stored per site when local storage is available. Border Rush scores territory percentage. Pocket Drive awards seven points for gaining 100 yards within four plays. A defender touching the pass costs a down.
+- [Pulse Jump](Pulse-Jump.txt) — Tap or press Space to jump. Hold to repeat. Clear 36 sets.
 
-The standalone index.html contains all five games and can also be served as a static site. GitHub's file viewer only displays its source.
+- [Border Rush](Border-Rush.txt) — Drag or use WASD. Loop back home to claim 45%. Avoid red.
+
+- [Skyline Swing](Skyline-Swing.txt) — Hold Space or touch to swing. Release to launch. Collect gold.
+
+- [Pocket Drive](Pocket-Drive.txt) — Tap a lane or press 1–3 to pass. Drag or use ↑ ↓ after the catch.
+
+Open a game link and use **Copy raw file** to copy the full line including `javascript:`. Edit a bookmark and replace its URL with that line. Use on trusted pages only. Some sites or browsers restrict bookmarklets. Replace any old bookmarks to get the updated games.
+
+Tap or press Space to start. P pauses, R restarts and Esc exits. Scores are saved per site when storage is available. The arcade in index.html runs offline and includes all five games. GitHub's source viewer does not run HTML.
+
+## Local game packs
+
+Choose **Open game pack** on the arcade page and select a trusted ZIP or HTML file. The page reads the file list locally and extracts only the game you click. Imported games run separately in a sandbox and can still make network requests. They may lose saves on exit or require features unavailable in the sandbox. Reopen the pack after refreshing. No external games are bundled in this repository.
